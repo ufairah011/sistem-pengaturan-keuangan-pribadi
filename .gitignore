@@ -1,0 +1,16 @@
+
+# File konfigurasi rahasia
+/config/database.php
+.env
+
+# Folder library dan dependency
+/vendor/
+/node_modules/
+
+# File sementara dan log
+*.log
+/storage/logs/
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
